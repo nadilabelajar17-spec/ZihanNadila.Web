@@ -1,0 +1,831 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zihan Nadila | Personal Branding</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --violet:#B99BD5;
+  --purple:#8C70A8;
+  --dark:#604B75;
+  --cream:#F8F2FC;
+  --white:#FFFFFF;
+  --text:#756481;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:'Poppins',sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  overflow-x:hidden;
+}
+
+nav {
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:17px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(15px);
+  z-index:1000;
+  box-shadow:0 3px 20px #8c70a811;
+}
+
+.logo {
+  color:var(--dark);
+  font-size:22px;
+  font-weight:800;
+}
+
+.logo span {color:var(--violet);}
+
+nav ul {
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav a {
+  text-decoration:none;
+  color:var(--text);
+  font-size:12px;
+  transition:.3s;
+}
+
+nav a:hover {color:var(--violet);}
+
+section {padding:110px 9%;}
+
+.section-title {
+  text-align:center;
+  margin-bottom:48px;
+}
+
+.section-title small {
+  color:var(--violet);
+  letter-spacing:4px;
+  font-size:11px;
+}
+
+.section-title h2 {
+  font-family:'Playfair Display',serif;
+  color:var(--dark);
+  font-size:39px;
+  margin-top:9px;
+}
+
+/* HOME */
+
+.home {
+  min-height:100vh;
+  padding-top:130px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:45px;
+  background:
+    radial-gradient(circle at 85% 20%,#E8D9F2,transparent 32%),
+    radial-gradient(circle at 10% 90%,#F0E3F5,transparent 30%),
+    var(--cream);
+}
+
+.home-text {max-width:610px;}
+
+.tag {
+  display:inline-block;
+  background:white;
+  color:var(--purple);
+  padding:10px 19px;
+  border-radius:30px;
+  font-size:11px;
+  margin-bottom:23px;
+}
+
+.home h1 {
+  font-size:clamp(40px,6vw,68px);
+  line-height:1.2;
+  color:var(--dark);
+}
+
+.home h1 span {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  color:#B28CCF;
+}
+
+.home h3 {
+  color:#987DB1;
+  margin-top:15px;
+  font-size:19px;
+  font-weight:500;
+}
+
+.home p {
+  font-size:13px;
+  line-height:2;
+  color:#84758F;
+  margin:23px 0;
+}
+
+/* FOTO HOME */
+
+.hero-photo {
+  width:320px;
+  height:390px;
+  min-width:280px;
+  padding:10px;
+  border-radius:48% 48% 35px 35px;
+  background:linear-gradient(145deg,#DCC9EC,#F6EAF5);
+  box-shadow:15px 15px 0 #E8DDF0;
+  position:relative;
+  flex-shrink:0;
+}
+
+.hero-photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  border-radius:inherit;
+}
+
+.hero-photo::after {
+  content:"♡";
+  position:absolute;
+  top:18px;
+  right:18px;
+  font-size:35px;
+  color:white;
+  text-shadow:0 2px 8px #604B75;
+}
+
+/* BUTTON */
+
+.btn {
+  display:inline-block;
+  background:linear-gradient(135deg,#B99BD5,#9276AD);
+  color:white;
+  text-decoration:none;
+  padding:14px 27px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.btn:hover {
+  transform:translateY(-5px);
+}
+
+/* ABOUT */
+
+.about {background:white;}
+
+.about-content {
+  display:grid;
+  grid-template-columns:1fr 1.5fr;
+  gap:50px;
+  align-items:center;
+}
+
+/* FOTO ABOUT */
+
+.about-photo-frame {
+  padding:12px;
+  background:linear-gradient(145deg,#DCC9EC,#F5EAF6);
+  border-radius:30px;
+  box-shadow:10px 10px 0 #F1E7F6;
+  max-width:340px;
+  margin:auto;
+  width:100%;
+}
+
+.about-photo-frame img {
+  width:100%;
+  height:350px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:22px;
+  display:block;
+}
+
+.about-text h3 {
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  color:var(--dark);
+  margin-bottom:17px;
+}
+
+.about-text p {
+  font-size:13px;
+  line-height:2;
+  color:#897B94;
+  margin-bottom:13px;
+}
+
+.bio-list {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:20px;
+}
+
+.bio-item {
+  padding:14px;
+  background:#F8F2FC;
+  border-radius:13px;
+  font-size:12px;
+}
+
+.bio-item b {
+  display:block;
+  color:var(--dark);
+  margin-bottom:5px;
+}
+
+/* EDUCATION */
+
+.education {background:var(--cream);}
+
+.education-card {
+  max-width:700px;
+  margin:auto;
+  background:white;
+  border-radius:24px;
+  padding:32px;
+  display:flex;
+  gap:22px;
+  align-items:center;
+}
+
+.edu-icon {
+  width:75px;
+  height:75px;
+  flex-shrink:0;
+  background:#EDE1F5;
+  border-radius:20px;
+  display:grid;
+  place-items:center;
+  font-size:35px;
+}
+
+.education-card h3 {
+  color:var(--dark);
+  font-size:17px;
+}
+
+.education-card p {
+  color:#91839B;
+  font-size:12px;
+  margin-top:8px;
+  line-height:1.8;
+}
+
+/* EXPERIENCE */
+
+.experience {background:white;}
+
+.experience-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.exp-card {
+  background:#FAF6FC;
+  padding:30px 23px;
+  border-radius:23px;
+  border:1px solid #F0E5F5;
+  transition:.3s;
+}
+
+.exp-card:hover {
+  transform:translateY(-8px);
+  box-shadow:0 12px 30px #8c70a822;
+}
+
+.exp-icon {
+  width:60px;
+  height:60px;
+  background:#EADDF3;
+  border-radius:18px;
+  display:grid;
+  place-items:center;
+  font-size:29px;
+  margin-bottom:20px;
+}
+
+.exp-card h3 {
+  color:var(--dark);
+  font-size:17px;
+  margin-bottom:12px;
+}
+
+.exp-card p {
+  color:#90829A;
+  font-size:12px;
+  line-height:1.9;
+}
+
+/* BUSINESS */
+
+.business {
+  background:linear-gradient(145deg,#EDE2F5,#F9F3FB);
+}
+
+.business-content {
+  max-width:850px;
+  margin:auto;
+  background:white;
+  padding:40px;
+  border-radius:30px;
+  text-align:center;
+}
+
+.brand-icon {
+  font-size:55px;
+  margin-bottom:15px;
+}
+
+.business-content h3 {
+  font-family:'Playfair Display',serif;
+  font-size:34px;
+  color:var(--dark);
+}
+
+.business-content h4 {
+  color:#B18CCB;
+  margin-top:8px;
+  font-size:14px;
+  letter-spacing:2px;
+}
+
+.business-content p {
+  max-width:620px;
+  margin:20px auto;
+  color:#897C94;
+  font-size:13px;
+  line-height:2;
+}
+
+.year {
+  display:inline-block;
+  background:#F1E7F7;
+  padding:10px 24px;
+  border-radius:30px;
+  color:#896AA7;
+  font-size:12px;
+}
+
+/* PROJECTS */
+
+.projects {background:white;}
+
+.empty-project {
+  max-width:650px;
+  margin:auto;
+  background:#FAF6FC;
+  border:2px dashed #D9C6E7;
+  border-radius:25px;
+  padding:55px 25px;
+  text-align:center;
+}
+
+.empty-project .icon {
+  font-size:50px;
+  margin-bottom:15px;
+}
+
+.empty-project h3 {
+  color:var(--dark);
+  font-family:'Playfair Display',serif;
+  font-size:24px;
+}
+
+.empty-project p {
+  color:#998BA3;
+  font-size:12px;
+  margin-top:10px;
+  line-height:1.9;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align:center;
+  background:linear-gradient(135deg,#EADCF4,#F8EFF8);
+}
+
+.contact>p {
+  max-width:480px;
+  margin:15px auto 30px;
+  font-size:13px;
+  line-height:2;
+  color:#897B94;
+}
+
+.socials {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.socials a {
+  display:inline-block;
+  text-decoration:none;
+  background:white;
+  color:var(--dark);
+  padding:14px 23px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.socials a:hover {
+  background:#9F80BC;
+  color:white;
+  transform:translateY(-4px);
+}
+
+/* FOOTER */
+
+footer {
+  background:#715A84;
+  color:white;
+  text-align:center;
+  padding:27px 15px;
+  font-size:11px;
+  line-height:2;
+}
+
+footer span {color:#F4D9FC;}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  section {padding:90px 7%;}
+
+  .home {
+    flex-direction:column-reverse;
+    text-align:center;
+    padding-top:140px;
+  }
+
+  .hero-photo {
+    width:250px;
+    height:290px;
+  }
+
+  .about-content {
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .experience-grid {
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:600px) {
+  nav {padding:15px 4%;}
+  .logo {font-size:16px;}
+  nav ul {gap:9px;}
+  nav a {font-size:9px;}
+  .section-title h2 {font-size:32px;}
+  .bio-list {grid-template-columns:1fr;}
+  .education-card {
+    padding:20px;
+    flex-direction:column;
+    text-align:center;
+  }
+  .business-content {padding:27px 18px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">Zihan<span>Nadila.</span> ♡</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+  <div class="home-text">
+    <div class="tag">
+      ✿ WELCOME TO MY PERSONAL WEBSITE ✿
+    </div>
+
+    <h1>Hello, I'm <span>Zihan Nadila</span></h1>
+
+    <h3>Student • Creative Soul • Young Entrepreneur</h3>
+
+    <p>
+      Hai! Selamat datang di ruang kecil yang
+      menceritakan perjalanan hidup, pengalaman,
+      dan impianku. Aku Zihan Nadila, seorang
+      mahasiswi yang percaya bahwa setiap
+      pengalaman adalah kesempatan untuk bertumbuh.
+
+      <br><br>
+
+      Dari dunia percetakan, teknologi komputer,
+      hingga membangun bisnis hijab sendiri,
+      aku terus belajar untuk menjadi pribadi
+      yang mandiri, kreatif, dan berani mencoba hal baru.
+
+      Bagiku, kesuksesan bukan hanya tentang tujuan,
+      tetapi juga tentang keberanian memulai
+      dan menikmati setiap prosesnya. 💜
+    </p>
+
+    <a href="#about" class="btn">
+      Kenali Aku Lebih Dekat ♡
+    </a>
+  </div>
+
+  <!-- FOTO UTAMA -->
+  <div class="hero-photo">
+    <img src=""
+         alt="Foto Profil Zihan Nadila">
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+  <div class="section-title">
+    <small>GET TO KNOW ME</small>
+    <h2>About Me ♡</h2>
+  </div>
+
+  <div class="about-content">
+
+    <!-- FOTO ABOUT -->
+    <div class="about-photo-frame">
+      <img src="images/zihan.jpg"
+           alt="Foto Zihan Nadila">
+    </div>
+
+    <div class="about-text">
+
+      <h3>A Little Story About Me</h3>
+
+      <p>
+        Perkenalkan, namaku <b>Zihan Nadila</b>.
+        Aku lahir pada tanggal 17 September 2006.
+        Saat ini aku sedang menempuh pendidikan
+        di Universitas Islam Negeri Mataram.
+      </p>
+
+      <p>
+        Aku adalah seseorang yang senang mempelajari
+        hal baru, memiliki rasa ingin tahu yang tinggi,
+        serta tertarik dengan dunia bisnis dan teknologi.
+      </p>
+
+      <p>
+        Aku pernah mendapatkan pengalaman bekerja
+        di usaha percetakan dan servis komputer.
+        Pengalaman tersebut mengajarkanku tentang
+        tanggung jawab, kedisiplinan, pelayanan,
+        dan pentingnya terus mengembangkan kemampuan.
+      </p>
+
+      <p>
+        Selain itu, aku juga mulai membangun usaha
+        hijab sendiri melalui brand
+        <b>HijabEra By ManZila</b> sejak tahun 2025.
+        Bagiku, menjadi seorang mahasiswi sekaligus
+        pebisnis adalah perjalanan yang penuh tantangan
+        sekaligus kesempatan untuk berkembang.
+      </p>
+
+      <div class="bio-list">
+        <div class="bio-item">
+          <b>♡ Nama Lengkap</b>
+          Zihan Nadila
+        </div>
+
+        <div class="bio-item">
+          <b>♡ Tanggal Lahir</b>
+          17 September 2006
+        </div>
+
+        <div class="bio-item">
+          <b>♡ Pendidikan</b>
+          UIN Mataram
+        </div>
+
+        <div class="bio-item">
+          <b>♡ Bidang Minat</b>
+          Bisnis & Teknologi
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="education" id="education">
+
+  <div class="section-title">
+    <small>MY EDUCATION</small>
+    <h2>Education 🎓</h2>
+  </div>
+
+  <div class="education-card">
+    <div class="edu-icon">🎓</div>
+    <div>
+      <h3>Universitas Islam Negeri Mataram</h3>
+      <p>
+        Saat ini sedang menempuh pendidikan
+        sebagai mahasiswi di Universitas Islam
+        Negeri Mataram.
+      </p>
+      <p><b>Terus belajar, bertumbuh, dan meraih impian.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="experience" id="experience">
+
+  <div class="section-title">
+    <small>MY JOURNEY</small>
+    <h2>Work Experience ✨</h2>
+  </div>
+
+  <div class="experience-grid">
+
+    <div class="exp-card">
+      <div class="exp-icon">🖨️</div>
+      <h3>Usaha Percetakan</h3>
+      <p>
+        Pernah bekerja di usaha percetakan.
+        Mendapatkan pengalaman mengenai proses
+        pekerjaan percetakan, ketelitian,
+        pelayanan, dan tanggung jawab.
+      </p>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-icon">💻</div>
+      <h3>Servis Komputer</h3>
+      <p>
+        Memiliki pengalaman bekerja di bidang
+        servis komputer. Mengenal lingkungan
+        kerja teknologi dan pentingnya ketelitian
+        dalam menangani pekerjaan.
+      </p>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-icon">🧕</div>
+      <h3>Hijab Business</h3>
+      <p>
+        Membangun dan mengembangkan usaha hijab
+        dengan brand HijabEra By ManZila
+        sejak tahun 2025.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- BUSINESS -->
+
+<section class="business">
+
+  <div class="section-title">
+    <small>MY LITTLE BUSINESS</small>
+    <h2>My Business ♡</h2>
+  </div>
+
+  <div class="business-content">
+
+    <div class="brand-icon">🧕🏻</div>
+
+    <h3>HijabEra</h3>
+    <h4>BY MANZILA</h4>
+
+    <p>
+      Sebuah perjalanan kecil dalam dunia
+      kewirausahaan yang aku bangun dengan
+      semangat dan harapan besar.
+
+      HijabEra By ManZila merupakan brand
+      usaha hijab yang aku mulai sejak tahun 2025.
+
+      Melalui usaha ini, aku belajar untuk menjadi
+      pribadi yang lebih mandiri, kreatif,
+      bertanggung jawab, dan berani mengambil peluang.
+
+      Aku percaya bahwa bisnis yang besar
+      selalu dimulai dari langkah kecil.
+    </p>
+
+    <div class="year">
+      ✨ ESTABLISHED IN 2025 ✨
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+
+  <div class="section-title">
+    <small>MY CREATIVE SPACE</small>
+    <h2>My Projects 🌷</h2>
+  </div>
+
+  <div class="empty-project">
+    <div class="icon">🌸</div>
+    <h3>Something Beautiful Is Coming!</h3>
+    <p>
+      Saat ini belum ada proyek yang ingin
+      ditampilkan. Namun, setiap proses belajar
+      adalah awal dari sebuah karya baru.
+      Nantikan cerita dan karya berikutnya! ♡
+    </p>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <div class="section-title">
+    <small>LET'S CONNECT</small>
+    <h2>Get In Touch 💌</h2>
+  </div>
+
+  <p>
+    Terima kasih telah meluangkan waktu
+    untuk mengenal cerita dan perjalananku.
+    Aku senang bisa terhubung dengan orang-orang
+    baru, berbagi pengalaman, dan membuka
+    kesempatan untuk berkolaborasi.
+  </p>
+
+  <div class="socials">
+
+    <a href="https://wa.me/6281927601251" target="_blank">
+      ☎ WhatsApp
+    </a>
+
+    <a href="https://instagram.com/zihnnadila2" target="_blank">
+      ◎ Instagram
+    </a>
+
+    <a href="mailto:zihannadila17@gmail.com">
+      ✉ Email
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  Made with ♡ by Zihan Nadila
+  <br>
+  Keep Growing, Keep Shining ✨
+  <br>
+  © 2026 Zihan Nadila. All Rights Reserved.
+</footer>
+
+</body>
+</html>
